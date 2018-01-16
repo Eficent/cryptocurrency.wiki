@@ -19,5 +19,5 @@ Implications in OCA
 * You need to create cryptocurrencies as a normal currency (`res.currency`)
 * You will need to retain the cost of crypto currencies while you hold them. As a consequence, seems logical to use an approach similar to stock.move or stock.quant to retain or get to know the cost of the crypto currencies. 
 * To analyze the differences in costing methods for stock in v11/v10. Perhaps we can apply the same procedure.
-* In crypto currencies the triggering of the transactionable event should occur when you send money or receive money. 
-* It seems logical that we should link the movements of crypto currencies with the `account.move.line`, associated to the asset account that represents the deposits of this crypto.
+* In crypto currencies the triggering of the transactionable event should occur when you send or receive money. 
+* It seems logical that we should link the movements of crypto currencies with the `account.move.line`, associated to the asset account move line that represents the deposits of this crypto.
