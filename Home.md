@@ -18,8 +18,8 @@ Accounting example
 ===================
 Assume crypto coins use symbol 'CC'
 * Selling consulting services, you receive 100 CC from a customer. At the time when you receive the CC the market value is 1 CC = $0.5. The transaction fee is $5.
-Dr. $45 Crypto Currency Deposit (100 CC)
-Cr. $45 Revenue (100 CC)
+** Dr. $45 Crypto Currency Deposit (100 CC)
+** Cr. $45 Revenue (100 CC)
 
 Implications in OCA
 ===================
