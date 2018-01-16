@@ -12,8 +12,12 @@ Accounting background
 * So, every time that I pay out with crypto, I need to value in terms of the reportable company currency what I receive back in exchange.
 * I understand that if you purchase something that is advertised in normal currency, and pay with crypto, the sale price is determined as advertised. 
 * If you purchase something that is advertised in crypto the sale price would be determined as fair market value at the time of the exchange.
+* When you pay out with crypto currencies, you can apply a FIFO, LIFO, Average cost method to determine the actual cost, same as it would apply to other property such as stock.
 
 Implications in OCA
 ===================
 * You need to create cryptocurrencies as a normal currency (`res.currency`)
-* Yo
+* You will need to retain the cost of crypto currencies while you hold them. As a consequence, seems logical to use an approach similar to stock.move or stock.quant to retain or get to know the cost of the crypto currencies. 
+* To analyze the differences in costing methods for stock in v11/v10. Perhaps we can apply the same procedure.
+* In crypto currencies the triggering of the transactionable event should occur when you send money or receive money. 
+* It seems logical that we should link the movements of crypto currencies with the `account.move.line`, associated to the asset account that represents the deposits of this crypto.
