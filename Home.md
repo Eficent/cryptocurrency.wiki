@@ -14,6 +14,13 @@ Accounting background
 * If you purchase something that is advertised in crypto the sale price would be determined as fair market value at the time of the exchange.
 * When you pay out with crypto currencies, you can apply a FIFO, LIFO, Average cost method to determine the actual cost, same as it would apply to other property such as stock.
 
+Accounting example
+===================
+Assume crypto coins use symbol 'CC'
+* Selling consulting services, you receive 100 CC from a customer. At the time when you receive the CC the market value is 1 CC = $0.5. The transaction fee is $5.
+Dr. $45 Crypto Currency Deposit (100 CC)
+Cr. $45 Revenue (100 CC)
+
 Implications in OCA
 ===================
 * You need to create cryptocurrencies as a normal currency (`res.currency`)
