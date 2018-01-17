@@ -17,10 +17,23 @@ Accounting background
 Accounting example
 ===================
 Assume crypto coins use symbol 'CC'.
+At the time when you receive the CC the market value is 1 CC = $0.5. The transaction fee is $5.
+Invoice to customer (day 1)
+---------------------------
+Market value (day 1): 1 CC = $0.5
+* Dr. 100 CC / $50 - Accounts receivable
+* Cr. 100 CC / $50 - Revenue
 
-* Selling consulting services, you receive 100 CC from a customer. At the time when you receive the CC the market value is 1 CC = $0.5. The transaction fee is $5.
-* Dr. $45 Crypto Currency Deposit (100 CC) #CCID: 00001
-* Cr. $45 Revenue (100 CC)
+Payment (day 2)
+---------------
+Market value (day 1): 1 CC = $1
+* Dr. 100 CC / $100 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
+* Cr. 100 CC / $50 - Accounts Receivable
+* Cr. $50 - Exchange Rate Gain (just the difference between what you received and Accounts Receivable)
+
+
+Summary: At day 1 you recognized revenue worth the market valuation at that time, $50. But when you actually cash-in the money, you recognize an extra gain associated to the currency revaluation.
+
 
 Implications in OCA
 ===================
