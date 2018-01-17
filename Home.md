@@ -33,9 +33,9 @@ Market value (day 1): 1 CC = $1
 * Cr. 100 CC / $50 - Accounts Receivable
 * Cr. $50 - Exchange Rate Gain (just the difference between what you received and Accounts Receivable)
 
-
 Summary: At day 1 you recognized revenue worth the market valuation at that time, $50. But when you actually cash-in the money, you recognize an extra gain associated to the currency revaluation.
 
+As a result of the Payment transaction you have 
 
 Implications in OCA
 ===================
