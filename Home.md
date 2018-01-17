@@ -15,7 +15,7 @@ Accounting background
 * When you pay out with crypto currencies, you can apply a FIFO, LIFO, Average cost method to determine the actual cost, same as it would apply to other property such as stock.
 
 Accounting example
-===================
+==================
 Assume crypto coins use symbol 'CC'.
 At the time when you receive the CC the market value is 1 CC = $0.5. The transaction fee is $5.
 Invoice to customer (day 1)
