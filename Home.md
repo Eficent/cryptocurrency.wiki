@@ -16,8 +16,10 @@ Accounting background
 
 Accounting example
 ==================
+
 Assume crypto coins use symbol 'CC'.
 At the time when you receive the CC the market value is 1 CC = $0.5. The transaction fee is $5.
+
 Invoice to customer (day 1)
 ---------------------------
 Market value (day 1): 1 CC = $0.5
