@@ -26,16 +26,26 @@ Market value (day 1): 1 CC = $0.5
 * Dr. 100 CC / $50 - Accounts receivable
 * Cr. 100 CC / $50 - Revenue
 
-Payment (day 2)
----------------
+Payment 1 (day 2)
+-----------------
 Market value (day 1): 1 CC = $1
-* Dr. 100 CC / $100 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
-* Cr. 100 CC / $50 - Accounts Receivable
-* Cr. $50 - Exchange Rate Gain (just the difference between what you received and Accounts Receivable)
+Transaction fee: $1
+* Dr. 50 CC / $50 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
+* Cr. $1 - Crypto Currency Deposit (transaction fee)
+* Cr. 50 CC / $25 - Accounts Receivable
+* Cr. $24 - Exchange Rate Gain (just the difference between what you received and Accounts Receivable)
 
 Summary: At day 1 you recognized revenue worth the market valuation at that time, $50. But when you actually cash-in the money, you recognize an extra gain associated to the currency revaluation.
 
-As a result of the Payment transaction you have 
+Payment 2 (day 3)
+-----------------
+Market value (day 1): 1 CC = $2
+Transaction fee: $2
+
+Inventory of CC
+---------------
+day 2: 100 CC @$1/each
+
 
 Implications in OCA
 ===================
