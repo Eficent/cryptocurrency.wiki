@@ -26,8 +26,8 @@ Market value (day 1): 1 CC = $0.5
 * Dr. 100 CC / $50 - Accounts receivable
 * Cr. 100 CC / $50 - Revenue
 
-Payment 1 (day 2)
------------------
+Incoming Payment 1 (day 2)
+--------------------------
 Market value (day 1): 1 CC = $1
 Transaction fee: $1
 * Dr. 50 CC / $50 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
@@ -37,15 +37,39 @@ Transaction fee: $1
 
 Summary: At day 1 you recognized revenue worth the market valuation at that time, $50. But when you actually cash-in the money, you recognize an extra gain associated to the currency revaluation.
 
-Payment 2 (day 3)
------------------
-Market value (day 1): 1 CC = $2
+Inventory of CC (day 1)
+----------------------
+day 1: 50 CC @$0,98/CC (total valuation of coins received - transaction fee / number of coins received)
+
+Incoming Payment 2 (day 3)
+--------------------------
+Market value (day 3): 1 CC = $2
 Transaction fee: $2
+* Dr. 50 CC / $100 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
+* Cr. $2 - Crypto Currency Deposit (transaction fee)
+* Cr. 50 CC / $25 - Accounts Receivable
+* Cr. $49 - Exchange Rate Gain (just the difference between what you received and Accounts Receivable)
 
 Inventory of CC
 ---------------
-day 2: 100 CC @$1/each
+day 1: 50 CC @$0,98/CC
+day 2: 50 CC @$1,96/CC
 
+Invoice to supplier (day 4)
+---------------------------
+Market value (day 4): 1 CC = $3
+* Cr. 150 CC / $450 - Accounts Payable
+* Dr. 150 CC / $450 - Expenses
+
+Outgoing Payment 1 (day 5)
+--------------------------
+Market value (day 1): 1 CC = $4
+Assume FIFO strategy for issuing crypto coins
+Transaction fee: $3
+* Dr. 75 CC / $225 - Accounts Payable
+* Dr. $3 - Crypto Currency Deposit (transaction fee)
+* Cr. 75 CC / $98 - Crypto Currency Deposit (Issuing 50 CC @$0,98/CC  + 25 CC @$1,96/CC)
+* Cr. $130 - Exchange Rate Gain (difference between what you issued and Accounts Payable)
 
 Implications in OCA
 ===================
