@@ -70,6 +70,10 @@ Transaction fee: $3
 * Dr. $3 - Crypto Currency Deposit (transaction fee)
 * Cr. 75 CC / $98 - Crypto Currency Deposit (Issuing 50 CC @$0,98/CC  + 25 CC @$1,96/CC)
 * Cr. $130 - Exchange Rate Gain (difference between what you issued and Accounts Payable)
+Inventory of CC
+---------------
+day 1: 0 CC @$0,98/CC
+day 2: 25 CC @$1,96/CC
 
 Implications in OCA
 ===================
