@@ -33,7 +33,7 @@ Transaction fee: $1
 * Dr. 50 CC / $50 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
 * Cr. $1 - Crypto Currency Deposit (transaction fee)
 * Cr. 50 CC / $25 - Accounts Receivable
-* Cr. $24 - Exchange Rate Gain (just the difference between what you received and Accounts Receivable)
+* Cr. $24 - Capital Gain (just the difference between what you received and Accounts Receivable)
 
 Summary: At day 1 you recognized revenue worth the market valuation at that time, $50. But when you actually cash-in the money, you recognize an extra gain associated to the currency revaluation.
 
@@ -48,7 +48,7 @@ Transaction fee: $2
 * Dr. 50 CC / $100 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
 * Cr. $2 - Crypto Currency Deposit (transaction fee)
 * Cr. 50 CC / $25 - Accounts Receivable
-* Cr. $49 - Exchange Rate Gain (just the difference between what you received and Accounts Receivable)
+* Cr. $49 - Capital Gain (just the difference between what you received and Accounts Receivable)
 
 Inventory of CC
 ---------------
@@ -67,9 +67,9 @@ Market value (day 1): 1 CC = $4
 Assume FIFO strategy for issuing crypto coins
 Transaction fee: $3
 * Dr. 75 CC / $225 - Accounts Payable
-* Dr. $3 - Crypto Currency Deposit (transaction fee)
+* Dr. $3 - Expense (transaction fee)
 * Cr. 75 CC / $98 - Crypto Currency Deposit (Issuing 50 CC @$0,98/CC  + 25 CC @$1,96/CC)
-* Cr. $130 - Exchange Rate Gain (difference between what you issued and Accounts Payable)
+* Cr. $130 - Capital Gain (difference between what you issued and Accounts Payable)
 Inventory of CC
 ---------------
 day 1: 0 CC @$0,98/CC
