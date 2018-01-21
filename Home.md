@@ -14,10 +14,7 @@ This project intends to implement cryptocurrency support for OCA.
 * When you pay with crypto currencies, you can apply a FIFO, LIFO or Average cost method to determine the actual property used, same as it would apply to other property such as stock.
 * At the end of each month open receivables and payables that are expressed in crypto currencies need to be revaluated at market value of the crypto.
 
-# Accounting scenarios
-
-## Credit Sales
-
+# Accounting examples
 Assume crypto coins use symbol 'CC'.
 At the time when you receive the CC the market value is 1 CC = $0.5. The transaction fee is $5.
 
