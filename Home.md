@@ -14,6 +14,9 @@ This project intends to implement cryptocurrency support for OCA.
 * When you pay with crypto currencies, you can apply a FIFO, LIFO or Average cost method to determine the actual property used, same as it would apply to other property such as stock.
 * At the end of each month open receivables and payables that are expressed in crypto currencies need to be revaluated at market value of the crypto.
 
+## Open issues
+* Is it possible to express an invoice in crypto currency? Seems possible, as long as you indicate what was the exchange rate used.
+
 # Accounting examples
 Assume crypto coins use symbol 'CC'.
 At the time when you receive the CC the market value is 1 CC = $0.5. The transaction fee is $5.
@@ -83,8 +86,8 @@ Starting Payables: 75CC / $275
 Dr. $225 Accounts Payable (150 CC*($3/CC - $1,5/CC))
 Cr. $225 Gain from exchange rate
 
-Implications in OCA
-===================
+# Implications in OCA
+
 * You need to create cryptocurrencies as a normal currency (`res.currency`)
 * You will need to retain the cost of crypto currencies while you hold them. As a consequence, seems logical to use an approach similar to stock.move or stock.quant to retain or get to know the cost of the crypto currencies. 
 * To analyze the differences in costing methods for stock in v11/v10. Perhaps we can apply the same procedure.
