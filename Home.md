@@ -1,7 +1,6 @@
 This project intends to implement cryptocurrency support for OCA.
 
 # Accounting background
-# =====================
 * Cryptocurrencies are considered property from a taxation standpoint. 
 * This means that every time that you receive or send cryptocurrencies, you are entering into a taxable transaction, and will need to report on the gain/loss resulting from the receipt/issue of the cryptocurrency. 
 * Cryptocurrencies are similar to currencies, and can be used in the exchange of goods and services between entities.
@@ -16,7 +15,6 @@ This project intends to implement cryptocurrency support for OCA.
 * At the end of each month open receivables and payables that are expressed in crypto currencies need to be revaluated at market value of the crypto.
 
 # Accounting scenarios
-# ====================
 
 ## Credit Sales
 
