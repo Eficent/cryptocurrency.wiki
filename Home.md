@@ -13,6 +13,7 @@ Accounting background
 * I understand that if you purchase something that is advertised in normal currency, and pay with crypto, the sale price is determined as advertised. 
 * If you purchase something that is advertised in crypto, the sale price would be determined as fair market value of the crypto at the time of the exchange.
 * When you pay with crypto currencies, you can apply a FIFO, LIFO or Average cost method to determine the actual property used, same as it would apply to other property such as stock.
+* At the end of each month open receivables and payables that are expressed in crypto currencies need to be revaluated at market value of the crypto.
 
 Accounting example
 ==================
@@ -22,13 +23,13 @@ At the time when you receive the CC the market value is 1 CC = $0.5. The transac
 
 Day 1: Invoice Cust/001 to customer
 -----------------------------------
-Market value (day 1): 1 CC = $0.5
+Market value of CC (day 1): 1 CC = $0.5
 * Dr. 100 CC / $50 - Accounts receivable
 * Cr. 100 CC / $50 - Revenue
 
 Day 2: Receive payment for half invoice Cust/001
 ------------------------------------------------
-Market value (day 1): 1 CC = $1
+Market value of CC (day 2): 1 CC = $1
 Transaction fee: $1
 * Dr. 50 CC / $50 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
 * Cr. $1 - Crypto Currency Deposit (transaction fee)
@@ -43,7 +44,7 @@ day 1: 50 CC @$0,98/CC (total valuation of coins received - transaction fee / nu
 
 Day 3: Receive remaining payment for invoice Cust/001
 -----------------------------------------------------
-Market value (day 3): 1 CC = $2
+Market value of CC (day 3): 1 CC = $2
 Transaction fee: $2
 * Dr. 50 CC / $100 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
 * Cr. $2 - Crypto Currency Deposit (transaction fee)
@@ -57,13 +58,13 @@ day 2: 50 CC @$1,96/CC
 
 Day 4: Invoice to supplier Supp/001
 -----------------------------------
-Market value (day 4): 1 CC = $3
+Market value of CC (day 4): 1 CC = $3
 * Cr. 150 CC / $450 - Accounts Payable
 * Dr. 150 CC / $450 - Expenses
 
 Day 5: Pay half invoice of Supp/001
 -----------------------------------
-Market value (day 1): 1 CC = $4
+Market value of CC (day 5): 1 CC = $4
 Assume FIFO strategy for issuing crypto coins
 Transaction fee: $3
 * Dr. 75 CC / $225 - Accounts Payable
@@ -75,6 +76,15 @@ Inventory of CC
 ---------------
 day 1: 0 CC @$0,98/CC
 day 2: 23,47 CC @$1,96/CC
+
+Day 6 (end of month): Revaluation of receivables and payables
+-------------------------------------------------------------
+Market value of CC (day 6): 1 CC = $1,5
+At the end of each month a revaluation needs to occur with open receivables and payables associated to invoices in crypto currencies.
+Starting Receivables: 0CC / $0
+Starting Payables: 75CC / $275
+Dr. $225 Accounts Payable (150 CC*($3/CC - $1,5/CC))
+Cr. $225 Gain from exchange rate
 
 Implications in OCA
 ===================
