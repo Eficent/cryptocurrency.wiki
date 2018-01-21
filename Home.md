@@ -1,7 +1,7 @@
 This project intends to implement cryptocurrency support for OCA.
 
-Accounting background
-=====================
+# Accounting background
+# =====================
 * Cryptocurrencies are considered property from a taxation standpoint. 
 * This means that every time that you receive or send cryptocurrencies, you are entering into a taxable transaction, and will need to report on the gain/loss resulting from the receipt/issue of the cryptocurrency. 
 * Cryptocurrencies are similar to currencies, and can be used in the exchange of goods and services between entities.
@@ -15,8 +15,10 @@ Accounting background
 * When you pay with crypto currencies, you can apply a FIFO, LIFO or Average cost method to determine the actual property used, same as it would apply to other property such as stock.
 * At the end of each month open receivables and payables that are expressed in crypto currencies need to be revaluated at market value of the crypto.
 
-Accounting example
-==================
+# Accounting scenarios
+# ====================
+
+## Credit Sales
 
 Assume crypto coins use symbol 'CC'.
 At the time when you receive the CC the market value is 1 CC = $0.5. The transaction fee is $5.
@@ -32,7 +34,7 @@ Day 2: Receive payment for half invoice Cust/001
 Market value of CC (day 2): 1 CC = $1
 Transaction fee: $1
 * Dr. 50 CC / $50 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
-* Cr. $1 - Crypto Currency Deposit (transaction fee)
+* Cr. $1 - Crypto Currency Deposit (transaction fee) - The cost of the transaction is added to the asset, same as it would occur with freight chy received. 
 * Cr. 50 CC / $25 - Accounts Receivable
 * Cr. $24 - Capital Gain (just the difference between what you received and Accounts Receivable)
 
