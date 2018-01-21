@@ -21,14 +21,14 @@ This project intends to implement cryptocurrency support for OCA.
 Assume crypto coins use symbol 'CC'.
 At the time when you receive the CC the market value is 1 CC = $0.5. The transaction fee is $5.
 
-Day 1: Invoice Cust/001 to customer
------------------------------------
+Day 1: Invoice Cust/001 to customer (expressed in CC)
+----------------------------------------------------
 Market value of CC (day 1): 1 CC = $0.5
 * Dr. 100 CC / $50 - Accounts receivable
 * Cr. 100 CC / $50 - Revenue
 
-Day 2: Receive payment for half invoice Cust/001
-------------------------------------------------
+Day 2: Receive payment for half invoice Cust/001 (in CC)
+--------------------------------------------------------
 Market value of CC (day 2): 1 CC = $1
 Transaction fee: $1
 * Dr. 50 CC / $50 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
@@ -42,8 +42,8 @@ Inventory of CC (day 1)
 ----------------------
 day 1: 50 CC @$0,98/CC (total valuation of coins received - transaction fee / number of coins received)
 
-Day 3: Receive remaining payment for invoice Cust/001
------------------------------------------------------
+Day 3: Receive remaining payment for invoice Cust/001 (in CC)
+-------------------------------------------------------------
 Market value of CC (day 3): 1 CC = $2
 Transaction fee: $2
 * Dr. 50 CC / $100 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
@@ -56,14 +56,14 @@ Inventory of CC
 day 1: 50 CC @$0,98/CC
 day 2: 50 CC @$1,96/CC
 
-Day 4: Invoice to supplier Supp/001
------------------------------------
+Day 4: Invoice to supplier Supp/001 (expressed in CC)
+-----------------------------------------------------
 Market value of CC (day 4): 1 CC = $3
 * Cr. 150 CC / $450 - Accounts Payable
 * Dr. 150 CC / $450 - Expenses
 
-Day 5: Pay half invoice of Supp/001
------------------------------------
+Day 5: Pay half invoice of Supp/001 (in CC)
+-------------------------------------------
 Market value of CC (day 5): 1 CC = $4
 Assume FIFO strategy for issuing crypto coins
 Transaction fee: $3
