@@ -27,6 +27,11 @@ Market value of CC (day 1): 1 CC = $0.5
 * Dr. 100 CC / $50 - Accounts receivable
 * Cr. 100 CC / $50 - Revenue
 
+Day 1: Invoice Cust/002 to customer (expressed in $)
+----------------------------------------------------
+* Dr. $100 - Accounts receivable
+* Cr. $100 - Revenue
+
 Day 2: Receive payment for half invoice Cust/001 (in CC)
 --------------------------------------------------------
 Market value of CC (day 2): 1 CC = $1
@@ -38,9 +43,20 @@ Transaction fee: $1
 
 Summary: At day 1 you recognized revenue worth the market valuation at that time, $50. But when you actually cash-in the money, you recognize an extra gain associated to the currency revaluation.
 
+Day 2: Receive payment for half invoice Cust/002 (in CC)
+--------------------------------------------------------
+Market value of CC (day 2): 1 CC = $1
+Transaction fee: $1,5
+* Dr. 100 CC / $100 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
+* Cr. $1,5 - Crypto Currency Deposit (transaction fee) - The cost of the transaction is added to the asset, same as it would occur with freight chy received. 
+* Cr. $100 - Accounts Receivable
+* Dr. $1,5 - Capital Loss (just the difference between what you received and Accounts Receivable)
+
 Inventory of CC (day 1)
 ----------------------
-day 1: 50 CC @$0,98/CC (total valuation of coins received - transaction fee / number of coins received)
+day 1: 
+* 50 CC @$0,98/CC (total valuation of coins received - transaction fee / number of coins received)
+* 100 CC @$0,985/CC
 
 Day 3: Receive remaining payment for invoice Cust/001 (in CC)
 -------------------------------------------------------------
@@ -53,29 +69,36 @@ Transaction fee: $2
 
 Inventory of CC
 ---------------
-day 1: 50 CC @$0,98/CC
-day 2: 50 CC @$1,96/CC
+day 1: 
+* 50 CC @$0,98/CC
+* 100 CC @$0,985/CC
+day 2: 
+* 50 CC @$1,96/CC
 
 Day 4: Invoice to supplier Supp/001 (expressed in CC)
 -----------------------------------------------------
 Market value of CC (day 4): 1 CC = $3
-* Cr. 150 CC / $450 - Accounts Payable
-* Dr. 150 CC / $450 - Expenses
+* Cr. 400 CC / $1200 - Accounts Payable
+* Dr. 400 CC / $1200 - Expenses
 
 Day 5: Pay half invoice of Supp/001 (in CC)
 -------------------------------------------
 Market value of CC (day 5): 1 CC = $4
 Assume FIFO strategy for issuing crypto coins
 Transaction fee: $3
-* Dr. 75 CC / $225 - Accounts Payable
+* Dr. 175 CC / $525 - Accounts Payable
 * Dr. $3 - Expense (transaction fee)
-* Cr. 75 CC / $98 - Crypto Currency Deposit (Issuing 50 CC @$0,98/CC  + 25 CC @$1,96/CC)
-* Cr. 1,53 CC / $3 - Crypto Currency Deposit (Issuing 25 CC @$1,96/CC) - pay the fees
-* Cr. $127 - Capital Gain (difference between what you issued and Accounts Payable)
+* Cr. 175 CC / $196,50 - Crypto Currency Deposit (Issuing 50 CC @$0,98/CC + 100 CC @$0,985/CC + 25 CC @$1,96/CC)
+* Cr. 1,53 CC / $3 - Crypto Currency Deposit (Issuing 1,53 CC @$1,96/CC) - pay the fees
+* Cr. $328,50 - Capital Gain (difference between what you issued and Accounts Payable)
+
 Inventory of CC
 ---------------
-day 1: 0 CC @$0,98/CC
-day 2: 23,47 CC @$1,96/CC
+day 1: 
+* 0 CC @$0,98/CC
+* 0 CC @$0,985/CC
+day 2: 
+* 23,47 CC @$1,96/CC
 
 Day 6 (end of month): Revaluation of receivables and payables
 -------------------------------------------------------------
