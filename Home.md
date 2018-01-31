@@ -34,7 +34,7 @@ Day 1: Invoice Cust/002 to customer (expressed in $)
 
 Day 2: Receive payment for half invoice Cust/001 (in CC)
 --------------------------------------------------------
-Market value of CC (day 2): 1 CC = $1
+Market value of CC (day 2): 1 CC = $0.7
 Transaction fee: $1
 * Dr. 50 CC / $50 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
 * Cr. $1 - Crypto Currency Deposit (transaction fee) - The cost of the transaction is added to the asset, same as it would occur with freight charge received. 
