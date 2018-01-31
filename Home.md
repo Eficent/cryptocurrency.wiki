@@ -27,53 +27,46 @@ Market value of CC (day 1): 1 CC = $0.5
 * Dr. 100 CC / $50 - Accounts receivable
 * Cr. 100 CC / $50 - Revenue
 
-Day 1: Invoice Cust/002 to customer (expressed in $)
-----------------------------------------------------
-* Dr. $100 - Accounts receivable
-* Cr. $100 - Revenue
-
 Day 2: Receive payment for half invoice Cust/001 (in CC)
 --------------------------------------------------------
-Market value of CC (day 2): 1 CC = $0.7
-Transaction fee: $1
-* Dr. 50 CC / $50 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
-* Cr. $1 - Crypto Currency Deposit (transaction fee) - The cost of the transaction is added to the asset, same as it would occur with freight charge received. 
-* Cr. 50 CC / $25 - Accounts Receivable
-* Cr. $24 - Capital Gain (just the difference between what you received and Accounts Receivable)
+Market value of CC (day 2): 1 CC = $0.8
 
-Summary: At day 1 you recognized revenue worth the market valuation at that time, $50. But when you actually cash-in the money, you recognize an extra gain associated to the currency revaluation.
+Payment transaction:
+* Dr. 50 CC / $40 - CC To Deposit (valued at market price at the time of receiving the coins)
+* Cr. 50 CC / $40 - Accounts Receivable
 
-Day 2: Receive payment for half invoice Cust/002 (in CC)
---------------------------------------------------------
-Market value of CC (day 2): 1 CC = $1
-Transaction fee: $1,5
-* Dr. 100 CC / $100 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
-* Cr. $1,5 - Crypto Currency Deposit (transaction fee) - The cost of the transaction is added to the asset, same as it would occur with freight chy received. 
-* Cr. $100 - Accounts Receivable
-* Dr. $1,5 - Capital Loss (just the difference between what you received and Accounts Receivable)
+Actual receipt of the coins:
+* Dr. 50 CC / $40 - CC Deposit (valued at market price at the time of receiving the coins)
+* Cr. 50 CC / $40 - CC To Deposit
 
 Inventory of CC (day 1)
 ----------------------
 day 1: 
-* 50 CC @$0,98/CC (total valuation of coins received - transaction fee / number of coins received)
-* 100 CC @$0,985/CC
+* 50 CC @$0,8/CC (total valuation of coins received / number of coins received)
 
 Day 3: Receive remaining payment for invoice Cust/001 (in CC)
 -------------------------------------------------------------
 Market value of CC (day 3): 1 CC = $2
-Transaction fee: $2
-* Dr. 50 CC / $100 - Crypto Currency Deposit (valued at market price at the time of receiving the coins)
-* Cr. $2 - Crypto Currency Deposit (transaction fee)
-* Cr. 50 CC / $25 - Accounts Receivable
-* Cr. $49 - Capital Gain (just the difference between what you received and Accounts Receivable)
+
+Payment transaction:
+* Dr. 50 CC / $100 - CC To Deposit (valued at market price at the time of receiving the coins)
+* Cr. 50 CC / $100 - Accounts Receivable
+
+Actual receipt of the coins:
+* Dr. 50 CC / $100 - CC Deposit (valued at market price at the time of receiving the coins)
+* Cr. 50 CC / $100 - CC To Deposit
+
+Full invoice reconciliation. Realization of the full transaction gain/loss:
+* Dr. 0 CC / $90 - Accounts Receivable
+* Cr. 0 CC / $90 - Crypto currency exchange gain
 
 Inventory of CC
 ---------------
 day 1: 
 * 50 CC @$0,98/CC
-* 100 CC @$0,985/CC
 day 2: 
-* 50 CC @$1,96/CC
+* 50 CC @$2,00/CC
+
 
 Day 4: Invoice to supplier Supp/001 (expressed in CC)
 -----------------------------------------------------
